@@ -233,3 +233,4 @@ tmp/
 
 # GitHub
 .github/*.md
+**/*.quarto_ipynb
